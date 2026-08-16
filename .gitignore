@@ -1,0 +1,4 @@
+# 生成产物与本地运行残留
+public/
+*.log
+.DS_Store
